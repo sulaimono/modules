@@ -12,7 +12,7 @@ resource "aws_eks_cluster" "this" {
   }
 
   role_arn = var.cluster_role_arn
-  version  = var.kubernetes_version
+  version  = var.cluster_version
 
   bootstrap_self_managed_addons = false
 

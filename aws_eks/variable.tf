@@ -3,7 +3,7 @@ variable "project_name" {
   type        = string
 }
 
-variable "kubernetes_version" {
+variable "cluster_version" {
   description = "Kubernetes version for the EKS"
   type        = string
 }
