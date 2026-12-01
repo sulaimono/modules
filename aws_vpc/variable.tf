@@ -32,13 +32,3 @@ variable "priv_subnet2_cidr_block" {
   description = "Second Private Subnet cidr block"
   type        = string
 }
-
-variable "k8s_role_elb" {
-  description = "Kubernetes Tag to the public subnet for the creation of its elb"
-  type        = string
-}
-
-variable "k8s_role_internal_elb" {
-  description = "Kubernetes Tag to the private subnet for the creation of its internal lb"
-  type        = string
-}

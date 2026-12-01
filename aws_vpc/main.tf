@@ -19,7 +19,7 @@ resource "aws_subnet" "public1" {
   availability_zone = "${var.aws_region}a"
 
   tags = {
-    (var.k8s_role_elb) = "1"
+    "kubernetes.io/role/elb" = "1"
     Name               = "${var.project_name}-pub-1"
   }
 
@@ -32,7 +32,7 @@ resource "aws_subnet" "public2" {
   availability_zone = "${var.aws_region}b"
 
   tags = {
-    (var.k8s_role_elb) = "1"
+    "kubernetes.io/role/elb" = "1"
     Name               = "${var.project_name}-pub-2"
   }
 
@@ -45,7 +45,7 @@ resource "aws_subnet" "private1" {
   availability_zone = "${var.aws_region}a"
 
   tags = {
-    (var.k8s_role_internal_elb) = "1"
+    "kubernetes.io/role/internal-elb" = "1"
     Name                        = "${var.project_name}-priv-1"
   }
 
@@ -58,7 +58,7 @@ resource "aws_subnet" "private2" {
   availability_zone = "${var.aws_region}b"
 
   tags = {
-    (var.k8s_role_internal_elb) = "1"
+    "kubernetes.io/role/internal-elb" = "1"
     Name                        = "${var.project_name}-priv-2"
   }
 
