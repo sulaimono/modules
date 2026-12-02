@@ -20,7 +20,7 @@ resource "aws_subnet" "public1" {
 
   tags = {
     "kubernetes.io/role/elb" = "1"
-    Name               = "${var.project_name}-pub-1"
+    Name                     = "${var.project_name}-pub-1"
   }
 
 }
@@ -33,7 +33,7 @@ resource "aws_subnet" "public2" {
 
   tags = {
     "kubernetes.io/role/elb" = "1"
-    Name               = "${var.project_name}-pub-2"
+    Name                     = "${var.project_name}-pub-2"
   }
 
 }
@@ -46,7 +46,7 @@ resource "aws_subnet" "private1" {
 
   tags = {
     "kubernetes.io/role/internal-elb" = "1"
-    Name                        = "${var.project_name}-priv-1"
+    Name                              = "${var.project_name}-priv-1"
   }
 
 }
@@ -59,7 +59,7 @@ resource "aws_subnet" "private2" {
 
   tags = {
     "kubernetes.io/role/internal-elb" = "1"
-    Name                        = "${var.project_name}-priv-2"
+    Name                              = "${var.project_name}-priv-2"
   }
 
 }
