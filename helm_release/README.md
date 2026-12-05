@@ -33,7 +33,7 @@ The GitOps repository must contain `config/argocd-values.yaml` on `main`, becaus
 module "helm_release" {
   source = "../../modules/helm_release"
   # or a pinned remote copy:
-  # source = "git::https://github.com/sulaimono/modules.git//helm_release?ref=v1.0.0"
+  # source = "git::https://github.com/username/repo.git//helm_release?ref=v1.0.0"
 
   argocd_chart_version          = "7.7.0"
   argocd_apps_chart_version     = "2.0.2"
