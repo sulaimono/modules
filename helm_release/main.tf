@@ -80,6 +80,8 @@ resource "helm_release" "argocd_self" {
     }
   })]
 
+  # The Application CRD is installed by the argo-cd chart; wait for it.
+  depends_on = [helm_release.argocd]
 }
 
 # Helm release to setup the monitoring tools in the argoCD
@@ -104,4 +106,6 @@ resource "helm_release" "monitoring" {
       }
     }),
   ]
+
+  depends_on = [helm_release.argocd_self]
 }
