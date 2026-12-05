@@ -8,11 +8,6 @@ variable "argocd_apps_chart_version" {
   type = string
 }
 
-variable "kube_prometheus_stack_chart_version" {
-  description = "Kube Prometheus Stack chart version"
-  type = string
-}
-
 variable "gitops_repo_url" {
   description = "GitOps repository URL"
   type        = string
